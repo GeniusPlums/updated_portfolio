@@ -142,7 +142,7 @@ export default function Home() {
           </div>
           <div className="entry-body">
             Two-year run as an independent operator through college. Clients
-            included Asian Paints and Seagull Industries. Web and automation
+            included Asian Paints and Ceigall Industries. Web and automation
             projects. Pivoted to product after customer pull made it clear voice
             agents were the next thing to build.
           </div>
