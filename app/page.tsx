@@ -1,12 +1,15 @@
+import Link from "next/link";
+
 export default function Home() {
   return (
     <main>
       <header className="reveal">
         <h1>Anish Adamane</h1>
         <p className="lede">
-          Founder of <a href="https://astrazen.co">Astrazen</a>, building AI voice
-          agents for sales conversations that take seven minutes, not thirty
-          seconds. Currently a student at Masters Union.
+          Operator-researcher on AI reliability — building OpenEnv environments
+          that make agent failure modes measurable and falsifiable. Founder of{" "}
+          <a href="https://astrazen.co">Astrazen</a>, where production voice
+          agents surfaced the role drift problem. Student at Masters Union.
         </p>
       </header>
 
@@ -21,8 +24,56 @@ export default function Home() {
         </p>
       </section>
 
+      <section className="finding reveal">
+        <h2>Recent Finding</h2>
+        <p>
+          GRPO on composable drift detectors raised training return to +3.2, but
+          held-out eval falsified the deployment hypothesis: trained checkpoint
+          scored −1.58 vs prompted baseline +0.19 on in-domain scenarios (V10,
+          June 2026). Train/eval disconnect — documented, not hidden.
+        </p>
+        <Link className="entry-link" href="/findings">
+          findings →
+        </Link>
+      </section>
+
       <section className="reveal">
         <h2>Selected Work</h2>
+
+        <article className="entry">
+          <div className="entry-header">
+            <span className="entry-title">Role Drift Environment</span>
+            <span className="entry-meta">OpenEnv · benchmark · 2026</span>
+          </div>
+          <div className="entry-body">
+            <p>
+              OpenEnv-compatible environment for measuring conversational agent
+              drift in deployable voice agents — termination loops, goal
+              abandonment, instruction violations, unprompted language switches.
+              Four failure modes from production transcripts, turned into
+              composable programmatic detectors.
+            </p>
+            <p>
+              Pre-registered held-out eval with bootstrap confidence intervals,
+              GRPO training recipe against a frozen adversarial customer
+              simulator, and published eval artifacts on Hugging Face. V10
+              benchmark falsified the deployment win — training return rose while
+              held-out performance fell.
+            </p>
+          </div>
+          <div className="stack">
+            Stack:{" "}
+            <span>
+              Python · OpenEnv · Qwen 2.5 · GRPO (TRL) · vLLM · Hugging Face
+            </span>
+          </div>
+          <a
+            className="entry-link"
+            href="https://github.com/GeniusPlums/OpenEnv-Finale"
+          >
+            github.com/GeniusPlums/OpenEnv-Finale →
+          </a>
+        </article>
 
         <article className="entry">
           <div className="entry-header">
@@ -90,34 +141,6 @@ export default function Home() {
           </a>
         </article>
 
-        <article className="entry">
-          <div className="entry-header">
-            <span className="entry-title">HENNGE recursion challenge</span>
-            <span className="entry-meta">2026</span>
-          </div>
-          <div className="entry-body">
-            <p>
-              Solved the backend recursion challenge in pure recursive Python —
-              no <code className="inline-code">for</code> or{" "}
-              <code className="inline-code">while</code> loops, no comprehensions.
-              Implemented RFC 6238 TOTP with HMAC-SHA-512 from spec for the
-              submission auth, verified against the published test vectors before
-              sending.
-            </p>
-          </div>
-          <div className="stack">
-            Stack:{" "}
-            <span>
-              Python 3.13 stdlib · HMAC-SHA-512 · HTTP Basic Auth · urllib
-            </span>
-          </div>
-          <a
-            className="entry-link"
-            href="https://gist.github.com/GeniusPlums/164b022d0f3b55d8e4f2c7bb8001ef23"
-          >
-            gist.github.com/GeniusPlums →
-          </a>
-        </article>
       </section>
 
       <section className="reveal">
@@ -181,7 +204,7 @@ export default function Home() {
         </ul>
       </section>
 
-      <footer>Last updated April 2026 · Bengaluru / Gurgaon, India</footer>
+      <footer>Last updated June 2026 · Bengaluru / Gurgaon, India</footer>
     </main>
   );
 }

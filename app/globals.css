@@ -91,6 +91,10 @@ main {
   animation-delay: 540ms;
 }
 
+.reveal:nth-child(6) {
+  animation-delay: 660ms;
+}
+
 @keyframes rise {
   to {
     opacity: 1;
@@ -153,6 +157,18 @@ h2 {
   color: var(--text);
   max-width: 60ch;
   font-variation-settings: "opsz" 24;
+}
+
+.finding {
+  margin-bottom: 52px;
+}
+
+.finding p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text-muted);
+  max-width: 58ch;
+  margin-bottom: 8px;
 }
 
 .entry {

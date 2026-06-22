@@ -3,7 +3,8 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Anish Adamane",
-  description: "Founder, Astrazen. Building AI voice agents.",
+  description:
+    "Operator-researcher on AI reliability. OpenEnv environments for role drift. Founder, Astrazen.",
 };
 
 export default function RootLayout({
