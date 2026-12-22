@@ -53,7 +53,7 @@ export default function Home() {
           </p>
           <blockquote>
             Anything copied over a weekend isn&apos;t a moat. Networks,
-            factories, capital and <em>vetted supply</em> can&apos;t be.
+            factories, capital and <em>vetted supply</em>{" "}can&apos;t be.
           </blockquote>
           <p className="cite">The Last Moats · Substack · September 2026</p>
           <div className="argument">
