@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Findings — Anish Adamane",
+  title: "Findings · Anish Adamane",
   description:
     "V10 benchmark verdict: GRPO training return rose while held-out eval falsified deployment improvement.",
 };
@@ -14,10 +14,10 @@ export default function Findings() {
         <h1>Findings</h1>
         <p className="lede">
           Pre-registered evaluation results from the{" "}
-          <a href="https://github.com/GeniusPlums/OpenEnv-Finale">
+          <a href="https://github.com/GeniusPlums/role-drift-env">
             Role Drift Environment
           </a>
-          . Numbers trace to published artifacts — not headline claims.
+          . Numbers trace to published artifacts, not headline claims.
         </p>
       </header>
 
@@ -57,7 +57,7 @@ export default function Findings() {
             <p>
               Detector calibration is necessary for learnable training signal
               (uncalibrated detectors produced negative learning slope). It is
-              not sufficient for held-out improvement under this recipe —
+              not sufficient for held-out improvement under this recipe:
               rollout length mismatch, distribution shift, and reward gaming are
               plausible contributors, not yet isolated.
             </p>
@@ -75,8 +75,8 @@ export default function Findings() {
         <ul className="contact-list">
           <li>
             <span className="contact-label">repo</span>
-            <a href="https://github.com/GeniusPlums/OpenEnv-Finale">
-              github.com/GeniusPlums/OpenEnv-Finale
+            <a href="https://github.com/GeniusPlums/role-drift-env">
+              github.com/GeniusPlums/role-drift-env
             </a>
           </li>
           <li>
@@ -93,7 +93,7 @@ export default function Findings() {
           </li>
           <li>
             <span className="contact-label">bench</span>
-            <a href="https://github.com/GeniusPlums/OpenEnv-Finale/blob/master/BENCHMARK.md">
+            <a href="https://github.com/GeniusPlums/role-drift-env/blob/master/BENCHMARK.md">
               BENCHMARK.md
             </a>
           </li>
