@@ -110,9 +110,11 @@ export default function Home() {
               </div>
               <div className="figure-key">
                 <span />
-                <span>Cheaper</span>
-                <span>Parity</span>
-                <span>Behind</span>
+                <span className="keys">
+                  <span>Cheaper</span>
+                  <span>Parity</span>
+                  <span>Behind</span>
+                </span>
               </div>
               <figcaption className="figure-note">
                 Illustration of the idea, not real data.

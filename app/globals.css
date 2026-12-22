@@ -151,7 +151,7 @@ a {
   font-size: clamp(40px, 7.2vw, 76px);
   line-height: 1.02;
   letter-spacing: -0.02em;
-  max-width: 15ch;
+  max-width: 18ch;
 }
 
 .hero h1 em {
@@ -383,16 +383,18 @@ a:hover .arrow.ne {
 
 .figure-key {
   display: grid;
-  grid-template-columns: 88px repeat(3, 1fr);
-  gap: 14px 4px;
+  grid-template-columns: 88px 1fr;
+  gap: 14px;
   margin-top: 14px;
   font-family: var(--mono);
   font-size: 11px;
   color: var(--muted);
 }
 
-.figure-key span:first-child {
-  grid-column: 1;
+.figure-key .keys {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
 }
 
 .figure-note {
@@ -861,10 +863,15 @@ footer {
 
   .figure-row,
   .figure-key {
-    grid-template-columns: 64px 1fr;
+    grid-template-columns: 76px 1fr;
+    gap: 10px;
   }
 
-  .figure-key {
-    grid-template-columns: 64px repeat(3, 1fr);
+  .figure {
+    padding: 18px 16px 14px;
+  }
+
+  .hero h1 {
+    font-size: 38px;
   }
 }
